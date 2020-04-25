@@ -20,17 +20,17 @@ Minecraft内のMOD情報として表示される。<br>
 <br>
 
 * 解説<br>
-  modid：MODのID。<br>
-  name：MODの名前。<br>
-  description：MODの説明。一応日本語も使える。<br>
-  version：MODのバージョン。<br>
-  mcversion：対象のMinecraftのバージョン。<br>
-  url：MODの公開されているサイトのURL<br>
-  updateUrl：アップデート用URL……らしい。<br>
-  authorList：作者リスト。<br>
-  credits：クレジット。作者リスト以外に書いときたい人がいれば。<br>
-  logoFile：ロゴファイルの格納場所。<br>
-　screenshots：スクリーンショット……らしい。<br>
-　requiredMods：前提MODのmodid。<br>
-　dependencies：先に読み込んでほしいMODのmodid。<br>
-　dependants：後に読み込んでほしいMODのmodid。<br>
+ modid：MODのID。<br>
+ name：MODの名前。<br>
+ description：MODの説明。一応日本語も使える。<br>
+ version：MODのバージョン。<br>
+ mcversion：対象のMinecraftのバージョン。<br>
+ url：MODの公開されているサイトのURL<br>
+ updateUrl：アップデート用URL……らしい。<br>
+ authorList：作者リスト。<br>
+ credits：クレジット。作者リスト以外に書いときたい人がいれば。<br>
+ logoFile：ロゴファイルの格納場所。<br>
+ screenshots：スクリーンショット……らしい。<br>
+ requiredMods：前提MODのmodid。<br>
+ dependencies：先に読み込んでほしいMODのmodid。<br>
+ dependants：後に読み込んでほしいMODのmodid。<br>
