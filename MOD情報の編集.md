@@ -30,7 +30,7 @@ Minecraft内のMOD情報として表示される。<br>
   authorList：作者リスト。<br>
   credits：クレジット。作者リスト以外に書いときたい人がいれば。<br>
   logoFile：ロゴファイルの格納場所。<br>
-  screenshots：スクリーンショット……らしい。<br>
+　screenshots：スクリーンショット……らしい。<br>
 　requiredMods：前提MODのmodid。<br>
-  dependencies：先に読み込んでほしいMODのmodid。<br>
+　dependencies：先に読み込んでほしいMODのmodid。<br>
 　dependants：後に読み込んでほしいMODのmodid。<br>
