@@ -1,0 +1,1 @@
+[Wiki TOPへ](https://github.com/anxenophon/obsidiantoolsmod/wiki)
